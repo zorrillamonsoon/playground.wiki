@@ -1,0 +1,2 @@
+Welcome to the playground wiki!
+A space where I can play and refresh and challenge my web development skills.  Initially this will be a playground space utilizing code that I generate from ai along with random ideas. Then I intend to make it something I can leverage as a template of all templates. Simply for fun.
